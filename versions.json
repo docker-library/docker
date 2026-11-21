@@ -2,40 +2,64 @@
   "29": {
     "arches": {
       "amd64": {
-        "dockerSha256": "6813af07af22b513006ef8c5a06ce9de8e19342274fdd300999ebd11ef5501d9",
-        "dockerUrl": "https://download.docker.com/linux/static/stable/x86_64/docker-29.10.2.tgz",
+        "cliSha256": "dad5400a24569ff4c5e2c37365016d1e77923fbcd28889af17016c5789c529f4",
+        "cliUrl": "https://download.docker.com/linux/static/stable/x86_64/docker-cli_29.10.2.tgz",
+        "engineSha256": "8d6edf6bfcb05b6506962955820b079b938810af04413a2b971230e18bac158d",
+        "engineUrl": "https://download.docker.com/linux/static/stable/x86_64/docker-engine_29.10.2.tgz",
         "rootlessExtrasSha256": "6d5c1ca19b94d47a7fe07af0156fb1a228728880d2a45baaa013afa39bf2d200",
         "rootlessExtrasUrl": "https://download.docker.com/linux/static/stable/x86_64/docker-rootless-extras-29.10.2.tgz"
       },
       "arm32v6": {
-        "dockerSha256": "77f1e66698b68933c5202bfa2150f6f5303b655f1d8c8da83683dc8fccc3d662",
-        "dockerUrl": "https://download.docker.com/linux/static/stable/armel/docker-29.10.2.tgz"
+        "cliSha256": "6234b01c917f764aaac1ca31543e27e1082d53cbab20ae85050a24b172b032ca",
+        "cliUrl": "https://download.docker.com/linux/static/stable/armel/docker-cli_29.10.2.tgz",
+        "engineSha256": "e56941ba87ce28bf12904ed08ed0d0b0981e01618427014bbcf422801a6db806",
+        "engineUrl": "https://download.docker.com/linux/static/stable/armel/docker-engine_29.10.2.tgz",
+        "rootlessExtrasSha256": "5bd076dd4e26b45b03c613310822203aa4db332220693357379359a5074fcd38",
+        "rootlessExtrasUrl": "https://download.docker.com/linux/static/stable/armel/docker-rootless-extras-29.10.2.tgz"
       },
       "arm32v7": {
-        "dockerSha256": "603a42fb2bd472ce862bef545405a16fc4474dffe81fe3554cfaa23a9183cd70",
-        "dockerUrl": "https://download.docker.com/linux/static/stable/armhf/docker-29.10.2.tgz"
+        "cliSha256": "56ef82c84d65d5f9e1ab62ace237adf45a0044777cea8556aea94178a0612c5a",
+        "cliUrl": "https://download.docker.com/linux/static/stable/armhf/docker-cli_29.10.2.tgz",
+        "engineSha256": "e44c24626e370e4c7fb419f2e0be5aefe38dfc7df35e71758eab0c4cabd5288f",
+        "engineUrl": "https://download.docker.com/linux/static/stable/armhf/docker-engine_29.10.2.tgz",
+        "rootlessExtrasSha256": "52d8e0804aa8473d8d227e09a902ba670fad9de48089decbd446b9eedad54862",
+        "rootlessExtrasUrl": "https://download.docker.com/linux/static/stable/armhf/docker-rootless-extras-29.10.2.tgz"
       },
       "arm64v8": {
-        "dockerSha256": "99b00c61e432feedd1c723fb95c9d8b639e7d46948d527346764f467611d205f",
-        "dockerUrl": "https://download.docker.com/linux/static/stable/aarch64/docker-29.10.2.tgz",
+        "cliSha256": "c3d7cb4ea087a2259ff8f472a19d23ba09446a2f680ae0be8fa1ff6a5959e02b",
+        "cliUrl": "https://download.docker.com/linux/static/stable/aarch64/docker-cli_29.10.2.tgz",
+        "engineSha256": "6cd14ae41c83362fa7e14bd2370ecb388c0b9a18563fd5648d0934005811b1db",
+        "engineUrl": "https://download.docker.com/linux/static/stable/aarch64/docker-engine_29.10.2.tgz",
         "rootlessExtrasSha256": "9cdadfde2a77c27308ed06d0b610e9ddaf8b21449cb38f99f674020de91fc932",
         "rootlessExtrasUrl": "https://download.docker.com/linux/static/stable/aarch64/docker-rootless-extras-29.10.2.tgz"
       },
       "ppc64le": {
-        "dockerSha256": "c54f7dde4a6e9cac31e0ebf3bf02e3d4082428a4b6e067b037084139be636b45",
-        "dockerUrl": "https://download.docker.com/linux/static/stable/ppc64le/docker-29.10.2.tgz"
+        "cliSha256": "da8516cf7048a16f4da4387f49a4157c70122d0b8b118e36949e4a9483bd1fd2",
+        "cliUrl": "https://download.docker.com/linux/static/stable/ppc64le/docker-cli_29.10.2.tgz",
+        "engineSha256": "19e80efe618885243662cc0db47e74b5fc1bdb8de8303bcb6df50d37bfcc93bf",
+        "engineUrl": "https://download.docker.com/linux/static/stable/ppc64le/docker-engine_29.10.2.tgz",
+        "rootlessExtrasSha256": "c33e26a86d819a49b81e59acd79d7a5814162d5d7450a6c414d95403e9ab6155",
+        "rootlessExtrasUrl": "https://download.docker.com/linux/static/stable/ppc64le/docker-rootless-extras-29.10.2.tgz"
       },
       "riscv64": {
-        "dockerSha256": "6fc5fecbf1ecaca96985dc84f361ae58a52c971d56f8c2b3ac9418de599ea153",
-        "dockerUrl": "https://download.docker.com/linux/static/stable/riscv64/docker-29.10.2.tgz"
+        "cliSha256": "89c65931477a1f145c14ddc27b6aee9bbb2f0f741dc7e86b93e0025d4ba54100",
+        "cliUrl": "https://download.docker.com/linux/static/stable/riscv64/docker-cli_29.10.2.tgz",
+        "engineSha256": "bf731e3a86854b146a1ff36a7bf745aa1a33270143be30fc5456a46e2c758b48",
+        "engineUrl": "https://download.docker.com/linux/static/stable/riscv64/docker-engine_29.10.2.tgz",
+        "rootlessExtrasSha256": "32857b970864864dc83471aa66ece274e44d9581e5359b997a30ffb98af23914",
+        "rootlessExtrasUrl": "https://download.docker.com/linux/static/stable/riscv64/docker-rootless-extras-29.10.2.tgz"
       },
       "s390x": {
-        "dockerSha256": "6d30c8c1c221a0deb305c6958b7356c4c692cceb5a505345fd7f5f7fb3fd400b",
-        "dockerUrl": "https://download.docker.com/linux/static/stable/s390x/docker-29.10.2.tgz"
+        "cliSha256": "9800363368b58b7ea60467f78001d8889e9582a870f1e8c870615bc1c95f3b97",
+        "cliUrl": "https://download.docker.com/linux/static/stable/s390x/docker-cli_29.10.2.tgz",
+        "engineSha256": "3224ea9c54968d5716fc228d070da85320f612dee3ea588699ceda32785b69e8",
+        "engineUrl": "https://download.docker.com/linux/static/stable/s390x/docker-engine_29.10.2.tgz",
+        "rootlessExtrasSha256": "0074bfbc9eaa452f0ec48b2758b11b095890a4d1ba22e5e2bb65e25a5b0b63c2",
+        "rootlessExtrasUrl": "https://download.docker.com/linux/static/stable/s390x/docker-rootless-extras-29.10.2.tgz"
       },
       "windows-amd64": {
-        "dockerSha256": "3438bfa948dbdc580c02d2f8679589a3ff18876192ee5ec999275b27a67b54bf",
-        "dockerUrl": "https://download.docker.com/win/static/stable/x86_64/docker-29.10.2.zip"
+        "cliSha256": "2900a025f479acbfed0ccfe5ef219ada8a8ee166d204e773bafa06c2ccb4a1bf",
+        "cliUrl": "https://download.docker.com/win/static/stable/x86_64/docker-cli_29.10.2.zip"
       }
     },
     "buildx": {
@@ -188,7 +212,77 @@
       },
       "version": "5.8.1"
     },
+    "containerd": {
+      "arches": {
+        "amd64": {
+          "file": "containerd-static-2.4.3-linux-amd64.tar.gz",
+          "sha256": "3c04696609939393e9943924009ce39177bdf0718d742b35796cb2b42adcbf05",
+          "url": "https://github.com/containerd/containerd/releases/download/v2.4.3/containerd-static-2.4.3-linux-amd64.tar.gz"
+        },
+        "arm64v8": {
+          "file": "containerd-static-2.4.3-linux-arm64.tar.gz",
+          "sha256": "37ce3afd1cfc9de12b6fa9998867af9c4948003cb12e757fdbabddb9f607680f",
+          "url": "https://github.com/containerd/containerd/releases/download/v2.4.3/containerd-static-2.4.3-linux-arm64.tar.gz"
+        },
+        "ppc64le": {
+          "file": "containerd-static-2.4.3-linux-ppc64le.tar.gz",
+          "sha256": "efe73508012019cf66be018a026149b258f22c93b47371ac23ce21648f695a6e",
+          "url": "https://github.com/containerd/containerd/releases/download/v2.4.3/containerd-static-2.4.3-linux-ppc64le.tar.gz"
+        },
+        "riscv64": {
+          "file": "containerd-static-2.4.3-linux-riscv64.tar.gz",
+          "sha256": "cc36b342c06e31f302145eb7b06c8e7494021cffc152f4fab4804940b5e14455",
+          "url": "https://github.com/containerd/containerd/releases/download/v2.4.3/containerd-static-2.4.3-linux-riscv64.tar.gz"
+        },
+        "s390x": {
+          "file": "containerd-static-2.4.3-linux-s390x.tar.gz",
+          "sha256": "182c9848d3f322fb282301cc8d45740fa499548df5c4b20e354d80b20b5328d0",
+          "url": "https://github.com/containerd/containerd/releases/download/v2.4.3/containerd-static-2.4.3-linux-s390x.tar.gz"
+        }
+      },
+      "version": "2.4.3"
+    },
     "dindCommit": "8d9e3502aba39127e4d12196dae16d306f76993d",
+    "runc": {
+      "arches": {
+        "amd64": {
+          "file": "runc.amd64",
+          "sha256": "50dcc0b257d724fe07f3852c2dda52340223f038227c7572644eec870741223e",
+          "url": "https://github.com/opencontainers/runc/releases/download/v1.5.3/runc.amd64"
+        },
+        "arm32v6": {
+          "file": "runc.armel",
+          "sha256": "339e33a5ee914e902b938e8fdc3487110f240dd82f23fadefa53c169c2982d06",
+          "url": "https://github.com/opencontainers/runc/releases/download/v1.5.3/runc.armel"
+        },
+        "arm32v7": {
+          "file": "runc.armhf",
+          "sha256": "411d8039888d71a167e6125f5bef2aef71f2ab80769c507cbeb7f51ba54f6392",
+          "url": "https://github.com/opencontainers/runc/releases/download/v1.5.3/runc.armhf"
+        },
+        "arm64v8": {
+          "file": "runc.arm64",
+          "sha256": "07b52aee923cc432c38fe4fb6809a08fc6471994efed650af3635350588a20be",
+          "url": "https://github.com/opencontainers/runc/releases/download/v1.5.3/runc.arm64"
+        },
+        "ppc64le": {
+          "file": "runc.ppc64le",
+          "sha256": "e773f7c88e536edfbd690ce3aa4efb192beaeabeeaedf8dd4400aff91a97c028",
+          "url": "https://github.com/opencontainers/runc/releases/download/v1.5.3/runc.ppc64le"
+        },
+        "riscv64": {
+          "file": "runc.riscv64",
+          "sha256": "780dd7e9e269d94c759c8578ef030b18c8d22fc4a43b8209465d5e485015f9bb",
+          "url": "https://github.com/opencontainers/runc/releases/download/v1.5.3/runc.riscv64"
+        },
+        "s390x": {
+          "file": "runc.s390x",
+          "sha256": "159738a9e973b5c74aa9dec39845c36809d9dbf61fd2bc859f6a455436c17976",
+          "url": "https://github.com/opencontainers/runc/releases/download/v1.5.3/runc.s390x"
+        }
+      },
+      "version": "1.5.3"
+    },
     "variants": [
       "cli",
       "dind",

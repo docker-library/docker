@@ -29,14 +29,35 @@ RUN set -eux; \
 			url='https://download.docker.com/linux/static/stable/x86_64/docker-rootless-extras-29.10.2.tgz'; \
 			sha256='6d5c1ca19b94d47a7fe07af0156fb1a228728880d2a45baaa013afa39bf2d200'; \
 			;; \
+		'armhf') \
+			url='https://download.docker.com/linux/static/stable/armel/docker-rootless-extras-29.10.2.tgz'; \
+			sha256='5bd076dd4e26b45b03c613310822203aa4db332220693357379359a5074fcd38'; \
+			;; \
+		'armv7') \
+			url='https://download.docker.com/linux/static/stable/armhf/docker-rootless-extras-29.10.2.tgz'; \
+			sha256='52d8e0804aa8473d8d227e09a902ba670fad9de48089decbd446b9eedad54862'; \
+			;; \
 		'aarch64') \
 			url='https://download.docker.com/linux/static/stable/aarch64/docker-rootless-extras-29.10.2.tgz'; \
 			sha256='9cdadfde2a77c27308ed06d0b610e9ddaf8b21449cb38f99f674020de91fc932'; \
+			;; \
+		'ppc64le') \
+			url='https://download.docker.com/linux/static/stable/ppc64le/docker-rootless-extras-29.10.2.tgz'; \
+			sha256='c33e26a86d819a49b81e59acd79d7a5814162d5d7450a6c414d95403e9ab6155'; \
+			;; \
+		'riscv64') \
+			url='https://download.docker.com/linux/static/stable/riscv64/docker-rootless-extras-29.10.2.tgz'; \
+			sha256='32857b970864864dc83471aa66ece274e44d9581e5359b997a30ffb98af23914'; \
+			;; \
+		's390x') \
+			url='https://download.docker.com/linux/static/stable/s390x/docker-rootless-extras-29.10.2.tgz'; \
+			sha256='0074bfbc9eaa452f0ec48b2758b11b095890a4d1ba22e5e2bb65e25a5b0b63c2'; \
 			;; \
 		*) echo >&2 "error: unsupported 'rootless.tgz' architecture ($apkArch)"; exit 1 ;; \
 	esac; \
 	\
 	wget -O 'rootless.tgz' "$url"; \
+	echo "$sha256 *"'rootless.tgz' | sha256sum -c -; \
 	\
 	tar --extract \
 		--file rootless.tgz \
