@@ -15,9 +15,9 @@ RUN $newPath = ('{0}\docker;{1}' -f $env:ProgramFiles, $env:PATH); \
 	[Environment]::SetEnvironmentVariable('PATH', $newPath, [EnvironmentVariableTarget]::Machine);
 # doing this first to share cache across versions more aggressively
 
-ENV DOCKER_VERSION 29.10.1
-ENV DOCKER_URL https://download.docker.com/win/static/stable/x86_64/docker-29.10.1.zip
-ENV DOCKER_SHA256 cda7ca0c5d7f7373ffbeec50d811de64c22efc43d2cbd10a2e4c95fdea3f4a09
+ENV DOCKER_VERSION 29.10.2
+ENV DOCKER_URL https://download.docker.com/win/static/stable/x86_64/docker-29.10.2.zip
+ENV DOCKER_SHA256 3438bfa948dbdc580c02d2f8679589a3ff18876192ee5ec999275b27a67b54bf
 
 RUN Write-Host ('Downloading {0} ...' -f $env:DOCKER_URL); \
 	Invoke-WebRequest -Uri $env:DOCKER_URL -OutFile 'docker.zip'; \

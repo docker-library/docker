@@ -23,39 +23,39 @@ RUN [ -e /etc/nsswitch.conf ] && grep '^hosts: files dns' /etc/nsswitch.conf
 RUN set -eux; \
 	addgroup -g 2375 -S docker
 
-ENV DOCKER_VERSION 29.10.1
+ENV DOCKER_VERSION 29.10.2
 
 RUN set -eux; \
 	\
 	apkArch="$(apk --print-arch)"; \
 	case "$apkArch" in \
 		'x86_64') \
-			url='https://download.docker.com/linux/static/stable/x86_64/docker-29.10.1.tgz'; \
-			sha256='061642059fa7f2ed9b2f04a327a951cff4249585cf04b2661c2a6539197c9962'; \
+			url='https://download.docker.com/linux/static/stable/x86_64/docker-29.10.2.tgz'; \
+			sha256='6813af07af22b513006ef8c5a06ce9de8e19342274fdd300999ebd11ef5501d9'; \
 			;; \
 		'armhf') \
-			url='https://download.docker.com/linux/static/stable/armel/docker-29.10.1.tgz'; \
-			sha256='0a5d05059d3d82099a35ec7326120f4789f43b1b238ecc318242b178b986f09c'; \
+			url='https://download.docker.com/linux/static/stable/armel/docker-29.10.2.tgz'; \
+			sha256='77f1e66698b68933c5202bfa2150f6f5303b655f1d8c8da83683dc8fccc3d662'; \
 			;; \
 		'armv7') \
-			url='https://download.docker.com/linux/static/stable/armhf/docker-29.10.1.tgz'; \
-			sha256='64e904668b30def335d933d5318b6310927a90a68570073d81741af78e71b1fd'; \
+			url='https://download.docker.com/linux/static/stable/armhf/docker-29.10.2.tgz'; \
+			sha256='603a42fb2bd472ce862bef545405a16fc4474dffe81fe3554cfaa23a9183cd70'; \
 			;; \
 		'aarch64') \
-			url='https://download.docker.com/linux/static/stable/aarch64/docker-29.10.1.tgz'; \
-			sha256='a38c8a9ef6d17bce07499bfd3a3688542274769dc3b4f75c06ea2705fe65053e'; \
+			url='https://download.docker.com/linux/static/stable/aarch64/docker-29.10.2.tgz'; \
+			sha256='99b00c61e432feedd1c723fb95c9d8b639e7d46948d527346764f467611d205f'; \
 			;; \
 		'ppc64le') \
-			url='https://download.docker.com/linux/static/stable/ppc64le/docker-29.10.1.tgz'; \
-			sha256='431f36bea426544239e95019e85a1d491b1b4817fd393fc5258fb2f000577791'; \
+			url='https://download.docker.com/linux/static/stable/ppc64le/docker-29.10.2.tgz'; \
+			sha256='c54f7dde4a6e9cac31e0ebf3bf02e3d4082428a4b6e067b037084139be636b45'; \
 			;; \
 		'riscv64') \
-			url='https://download.docker.com/linux/static/stable/riscv64/docker-29.10.1.tgz'; \
-			sha256='f30e9d9f642feaf4bc175d8c114f4b0bd4fa0032f2352ffbc1d3269592b9c6bf'; \
+			url='https://download.docker.com/linux/static/stable/riscv64/docker-29.10.2.tgz'; \
+			sha256='6fc5fecbf1ecaca96985dc84f361ae58a52c971d56f8c2b3ac9418de599ea153'; \
 			;; \
 		's390x') \
-			url='https://download.docker.com/linux/static/stable/s390x/docker-29.10.1.tgz'; \
-			sha256='c161754580a9e74a8af85a78b9ee7c79a5971676c28113b88f117cafd8036728'; \
+			url='https://download.docker.com/linux/static/stable/s390x/docker-29.10.2.tgz'; \
+			sha256='6d30c8c1c221a0deb305c6958b7356c4c692cceb5a505345fd7f5f7fb3fd400b'; \
 			;; \
 		*) echo >&2 "error: unsupported 'docker.tgz' architecture ($apkArch)"; exit 1 ;; \
 	esac; \
